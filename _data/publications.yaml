@@ -44,7 +44,7 @@ papers:
       - text: "Hugging Face #1 Paper of the Day"
         url: "https://huggingface.co/papers/2602.23152"
         variant: blue
-      - text: "Hugging Face 40k+ downloads"
+      - text: "Hugging Face 58k+ downloads"
         url: "https://huggingface.co/datasets/OpenRaiser/CoW-Bench"
         variant: blue
     selected: y
@@ -59,6 +59,27 @@ papers:
     selected: y
 
 # A
+
+  - title: "RankE: End-to-End Post-Training for Discrete Text-to-Image Generation with Decoder Co-Evolution"
+    authors: "Siyong Jian, Siyuan Li, Luyuan Zhang, Zedong Wang, Xin Jin, Ying Li, <b>Cheng Tan*</b>, Huan Wang*"
+    venue: "NeurIPS, 2026."
+    paper_pdf: "https://arxiv.org/pdf/2605.21195"
+    code: "https://github.com/syjmelody/RankE"
+    selected: y
+
+  - title: "PAGER: Bridging the Semantic-Execution Gap in Point-Precise Geometric GUI Control"
+    authors: "Jingxuan Wei, Xi Bai, Shan Liu, Caijun Jia, Zheng Sun, Xinglong Xu, Siyuan Li, Linzhuang Sun, Bihui Yu, Conghui He, <b>Cheng Tan*</b>"
+    venue: "NeurIPS, 2026."
+    paper_pdf: "https://arxiv.org/pdf/2605.15963"
+    code: "https://github.com/OpenRaiser/Pager"
+    selected: y
+
+  - title: "Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists"
+    authors: "Yujun Wu, Dongxu Zhang, Xinchen Li, Jinhang Xu, Yiling Duan, Yumou Liu, Jiabao Pan, Qiyuan Zhu, Xuanhe Zhou, Jingxuan Wei, Siyuan Li, Jintao Chen, Conghui He, <b>Cheng Tan*</b>"
+    venue: "NeurIPS, 2026."
+    paper_pdf: "https://arxiv.org/pdf/2604.28158"
+    code: "https://github.com/OpenRaiser/Intern-Atlas"
+    selected: y
 
   - title: "Decouple to Generalize: Context-First Self-Evolving Learning for Data-Scarce Vision-Language Reasoning"
     authors: "Tingyu Li, Zheng Sun, Jingxuan Wei, Siyuan Li, Conghui He, Lijun Wu, <b>Cheng Tan*</b>"
