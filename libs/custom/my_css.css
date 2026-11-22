@@ -1,3 +1,11 @@
+/* Blog lists use the same quiet hierarchy as the academic homepage. */
+.blog-entry { margin-top: 2.4rem; }
+.blog-entry + .blog-entry { border-top: 1px solid #eee; padding-top: 2rem; }
+.blog-entry-date { color: #666; font-size: 1.2rem; margin-bottom: .5rem; }
+.blog-entry-title { font-size: 2rem; font-weight: 600; line-height: 1.4; margin: 0 0 .7rem; }
+.blog-entry-title a { text-decoration: none; }
+.blog-entry-description { color: #444; line-height: 1.65; margin-bottom: 1.2rem; }
+
 h4 {
   letter-spacing: .1rem; }
 .container {

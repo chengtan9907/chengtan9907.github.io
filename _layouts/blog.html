@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>{{ page.title | escape }} · {{ site.data.main_info.name | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="author" content="{{ site.data.main_info.name | escape }}">
+  {% assign public_origin = site.url | default: 'https://chengtan9907.github.io' %}
+  <link rel="canonical" href="{{ public_origin }}{{ site.baseurl }}{{ page.url }}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ public_origin }}{{ site.baseurl }}{{ page.url }}">
+  {% assign social_image = page.cover | default: '/assets/blog/rsearch/space.png' %}
+  <meta property="og:image" content="{{ public_origin }}{{ site.baseurl }}{{ social_image }}">
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="{{ '/libs/icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/blog/editorial.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+  <a class="skip-link" href="#article">Skip to article</a>
+  <header class="site-bar">
+    <a class="site-name" href="{{ '/' | relative_url }}">{{ site.data.main_info.name }}</a>
+    <nav aria-label="Site navigation"><a href="{{ '/' | relative_url }}">Home</a><a href="{{ '/blog/' | relative_url }}">Blog</a></nav>
+  </header>
+  <main class="article-shell" id="article">
+    <article>
+      <header class="article-header">
+        <p class="article-meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time><span aria-hidden="true"> · </span>{% assign word_count = content | strip_html | number_of_words %}{% assign read_minutes = word_count | divided_by: 200 | plus: 1 %}{{ read_minutes }} min read</p>
+        <h1>{{ page.title }}</h1>
+        {% if page.subtitle %}<p class="article-dek">{{ page.subtitle }}</p>{% endif %}
+        {% if page.cover %}
+        <figure class="article-cover">
+          <img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | escape }}" width="1600" height="900" fetchpriority="high" decoding="async">
+        </figure>
+        {% endif %}
+      </header>
+      <div class="article-body">{{ content }}</div>
+    </article>
+    <footer class="article-footer"><a href="{{ '/blog/' | relative_url }}">All posts</a><a href="{{ '/' | relative_url }}">Back to homepage</a></footer>
+  </main>
+</body>
+</html>

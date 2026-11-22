@@ -1,0 +1,7 @@
+{% for post in site.posts %}
+<article class="blog-entry">
+  <p class="blog-entry-date"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%B %-d, %Y' }}</time></p>
+  <h5 class="blog-entry-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h5>
+  <p class="blog-entry-description">{{ post.description | escape }}</p>
+</article>
+{% endfor %}

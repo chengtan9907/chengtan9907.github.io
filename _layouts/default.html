@@ -6,8 +6,8 @@
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
   <meta charset="utf-8">
   {% capture page_title_name %}{{ site.data.main_info.name }}{% if site.data.main_info.chinese_name and site.data.main_info.chinese_name != "" %} ({{ site.data.main_info.chinese_name }}){% endif %}{% endcapture %}
-  <title>{{ page_title_name }}</title>
-  <meta name="description" content="{{ site.data.main_info.description }}">
+  <title>{% if page.title and page.title != 'Homepage' %}{{ page.title | escape }} · {% endif %}{{ page_title_name }}</title>
+  <meta name="description" content="{{ page.description | default: site.data.main_info.description | escape }}">
   <meta name="author" content="{{ site.data.main_info.name }}">
   <meta property="og:title" content="{{ page_title_name }}" />
   <meta property="og:description" content="{{ site.data.main_info.description }}" />
@@ -117,6 +117,7 @@
       <div class="container">
         <ul class="navbar-list">
           <li class="navbar-item"><a class="navbar-link" href={{ "/index.html#news" | prepend: site.baseurl }}>News</a></li>
+          <li class="navbar-item"><a class="navbar-link" href="{{ '/index.html#blog' | relative_url }}">Blog</a></li>
           <li class="navbar-item"><a class="navbar-link" href={{ "/index.html#publications" | prepend: site.baseurl }}>Publications</a></li>
           <li class="navbar-item"><a class="navbar-link" href={{ "/index.html#service" | prepend: site.baseurl }}>Service</a></li>
           <li class="navbar-item"><a class="navbar-link" href={{ "/index.html#resume" | prepend: site.baseurl }}>Vita</a></li>

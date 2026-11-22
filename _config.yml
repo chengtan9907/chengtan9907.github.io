@@ -1,0 +1,9 @@
+url: "https://chengtan9907.github.io"
+baseurl: ""
+timezone: Asia/Shanghai
+markdown: kramdown
+permalink: /blog/:title/
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

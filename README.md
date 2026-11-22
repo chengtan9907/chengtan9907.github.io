@@ -1,5 +1,20 @@
 # Martin Saveski's Website
 
+## Blog
+
+Posts live in `_posts/` and use `_layouts/blog.html`. Add a dated Markdown file with `title`, `description`, `date`, and `permalink` in its front matter. The homepage Blog section and `/blog/` both use `_includes/blog_list.html` and automatically list the posts.
+
+The English RSearch article is at `/blog/rsi-is-search/`. Its approved illustration panels and provenance are under `assets/blog/rsearch/`.
+
+To preview with the pinned dependencies:
+
+```sh
+bundle install
+bundle exec jekyll serve
+```
+
+The site timezone is `Asia/Shanghai`, so locally dated posts are not inadvertently hidden as future posts by a UTC build.
+
 ## Updates guide
 Change one of the files in `_data`, unless you are changing the look of the website.
 
