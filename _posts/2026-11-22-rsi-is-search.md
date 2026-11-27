@@ -37,7 +37,7 @@ Recording these distinctions makes exploration cumulative. Later attempts can se
 
 Once attempts are comparable, independent ones can proceed in parallel. Each needs its own working environment, so changes do not collide and results can be traced back to a particular intervention.
 
-The important scheduling choice is to let evidence return as soon as it is ready. One experiment should not wait for an unrelated one to finish before it can be evaluated or revised. Dynamic workflows can keep this pipeline moving as dependencies resolve.
+The important scheduling choice is to let evidence return as soon as it is ready. One experiment should not wait for an unrelated one to finish before it can be evaluated or revised, and long-running lanes can be delegated so scarce resources are released as soon as each stage completes. Dynamic workflows can keep this pipeline moving as dependencies resolve.
 
 Lower-cost models make wider exploration more affordable. But useful throughput depends on the actual bottleneck: shared hardware, API limits, slow evaluation, and repeated repairs can absorb the extra capacity. Speed matters because it shortens the wait for the next informative observation.
 
@@ -71,7 +71,7 @@ Useful findings need to outlive the conversation that produced them. Goals, expe
 
 Continuity also requires stable execution. Background supervision, recovery, and explicit completion checks help long tasks continue despite session boundaries. A returning agent needs to know both what was learned and what is still running, so it can resume rather than repeat work.
 
-These records should influence behavior: a known failure changes the next proposal; an existing job is not submitted again; a useful observation becomes the starting point for another experiment. Saving a transcript is only the beginning. The next session has to use it.
+These records should influence behavior: a known failure changes the next proposal; an existing job is not submitted again; recurring waits or review bottlenecks refine the operating rules themselves. Saving a transcript is only the beginning. The next session has to use it.
 
 <figure class="search-figure" aria-labelledby="efficiency-continuity-caption">
   <div class="search-panels">
