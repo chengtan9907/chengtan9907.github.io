@@ -54,7 +54,7 @@ Lower-cost models make wider exploration more affordable. But useful throughput 
       <img src="{{ '/assets/blog/rsearch/speed.png' | relative_url }}" alt="Several blue exploration ribbons advance independently through an open field." width="984" height="1100" loading="lazy" decoding="async">
     </section>
   </div>
-  <figcaption id="space-speed-caption">A meaningful space gives parallel exploration a direction. Conceptual illustrations generated with Seedream, not measured trajectories.</figcaption>
+  <figcaption id="space-speed-caption">A meaningful space gives parallel exploration a direction.</figcaption>
 </figure>
 
 ## Search efficiency: spend the budget where it matters
@@ -86,7 +86,7 @@ These records should influence behavior: a known failure changes the next propos
       <img src="{{ '/assets/blog/rsearch/continuity.png' | relative_url }}" alt="A blue exploration trace continues across layered work periods and resumes after an interruption." width="984" height="940" loading="lazy" decoding="async">
     </section>
   </div>
-  <figcaption id="efficiency-continuity-caption">Evidence helps choose a direction; retained context lets exploration continue. Generated concept illustrations, not performance results.</figcaption>
+  <figcaption id="efficiency-continuity-caption">Evidence helps choose a direction; retained context lets exploration continue.</figcaption>
 </figure>
 
 ## Scale a process that can accumulate
